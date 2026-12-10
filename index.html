@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA no Mercado de Trabalho: Oportunidade ou Ameaça?</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte moderna do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-content">
+            <div>
+                <span class="badge">Educação Digital e Computação</span>
+                <h1>Inteligência Artificial no Mercado de Trabalho</h1>
+                <p>Oportunidade de inovação ou ameaça aos empregos do futuro?</p>
+            </div>
+            <!-- Botão interativo de Tema Claro/Escuro (Ponto Extra JS) -->
+            <button id="btn-tema" class="btn-outline" aria-label="Alternar tema">
+                🌙 Modo Escuro
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+        
+        <!-- Seção 1: Introdução e Imagem Ilustrativa -->
+        <section class="card intro-section">
+            <div class="intro-text">
+                <h2>A Nova Revolução Industrial</h2>
+                <p>
+                    A rápida ascensão da Inteligência Artificial Generativa e da automação está redefinindo a forma como trabalhamos, criamos e tomamos decisões. Assim como a internet e a eletricidade no passado, a IA transforma profissões existentes e cria funções antes inimagináveis.
+                </p>
+                <p>
+                    O grande debate atual não é sobre se a IA vai mudar o mercado, mas <strong>como profissionais e empresas devem se adaptar</strong> para aproveitar seu potencial sem deixar trabalhadores para trás.
+                </p>
+            </div>
+            <div class="intro-image">
+                <img 
+                    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" 
+                    alt="Representação visual de Inteligência Artificial e tecnologia digital"
+                >
+                <span class="caption">A colaboração entre humanos e sistemas inteligentes impulsiona a nova economia.</span>
+            </div>
+        </section>
+
+        <!-- Seção 2: Oportunidades vs. Ameaças -->
+        <section class="grid-2">
+            <article class="card border-green">
+                <h3>🚀 Oportunidades e Inovação</h3>
+                <ul>
+                    <li><strong>Aumento de Produtividade:</strong> Automação de tarefas repetitivas, liberando tempo para atividades estratégicas e criativas.</li>
+                    <li><strong>Novas Profissões:</strong> Surgimento de carreiras como Engenheiro de Prompt, Especialista em Ética de IA e Analista de Dados Avançados.</li>
+                    <li><strong>Apoio à Tomada de Decisão:</strong> Análise rápida de grandes volumes de dados na medicina, engenharia, finanças e educação.</li>
+                    <li><strong>Inclusão e Acessibilidade:</strong> Ferramentas de tradução simultânea, leitura de tela inteligente e assistência personalizada.</li>
+                </ul>
+            </article>
+
+            <article class="card border-red">
+                <h3>⚠️ Desafios e Ameaças</h3>
+                <ul>
+                    <li><strong>Substituição de Funções:</strong> Cargos operacionais e administrativos rotineiros correm maior risco de automação.</li>
+                    <li><strong>Desigualdade Digital:</strong> Profissionais sem acesso à capacitação tecnológica podem enfrentar dificuldades de recolocação.</li>
+                    <li><strong>Vieses Algorítmicos:</strong> Sistemas treinados com dados enviesados podem reproduzir discriminações em processos seletivos.</li>
+                    <li><strong>Privacidade e Direitos Autorais:</strong> Uso indevido de dados corporativos e propriedade intelectual sem regulamentação clara.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Seção 3: Habilidades do Futuro -->
+        <section class="card">
+            <h2>O que o Profissional do Futuro Precisa Desenvolver?</h2>
+            <p class="subtitle">A tecnologia evolui rápido, mas as competências humanas continuam insubstituíveis:</p>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h4>🧠 Pensamento Crítico</h4>
+                    <p>Saber avaliar, questionar e validar as respostas geradas pela IA em vez de aceitá-las cegamente.</p>
+                </div>
+                <div class="skill-box">
+                    <h4>🤝 Inteligência Emocional</h4>
+                    <p>Empatia, liderança, negociação e trabalho em equipe são habilidades essencialmente humanas.</p>
+                </div>
+                <div class="skill-box">
+                    <h4>📚 Aprendizado Contínuo</h4>
+                    <p>Disposição para aprender novas ferramentas digitais ao longo de toda a vida profissional (Lifelong Learning).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Quiz Interativo (Ponto Extra JS) -->
+        <section class="card quiz-section">
+            <h2>Teste seus Conhecimentos (Interativo)</h2>
+            <p>Responda à pergunta rápida abaixo para testar sua visão sobre o futuro do trabalho:</p>
+            
+            <div id="quiz-box">
+                <p class="quiz-question"><strong>Pergunta:</strong> Qual é a postura mais recomendada para os profissionais diante do avanço da Inteligência Artificial?</p>
+                
+                <div class="quiz-options">
+                    <button class="quiz-btn" onclick="verificarResposta(false)">
+                        A) Ignorar a tecnologia, pois ela é apenas uma moda passageira.
+                    </button>
+                    <button class="quiz-btn" onclick="verificarResposta(true)">
+                        B) Usar a IA como ferramenta de apoio e desenvolver habilidades humanas e críticas.
+                    </button>
+                    <button class="quiz-btn" onclick="verificarResposta(false)">
+                        C) Deixar que a IA tome todas as decisões sem supervisão humana.
+                    </button>
+                </div>
+
+                <p id="quiz-feedback" class="feedback-msg"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé Obrigatório -->
+    <footer>
+        <div class="container">
+            <p><strong>Desenvolvido por:</strong> [Seu Nome Completo] — <strong>Turma:</strong> [Sua Turma]</p>
+            <p class="footer-sub">Atividade de Fechamento do 3º Trimestre • Educação Digital e Computação • 2026</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
